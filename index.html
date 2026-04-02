@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title></title>
+</head>
+
+<body>
+    <h2>JavaScript Datatypes, Let keyword and Loops</h2>
+    <p id="result"></p>
+    <script>
+        let text = "";
+        for (let i = 0; i < 10; i++) {
+            let rand = Math.floor(Math.random() * 100) + 1; // 1..100
+            text += "Random value #" + (i + 1) + ": " + rand + "<br>";
+        }
+        document.getElementById("result").innerHTML = text;
+    </script>
+</body>
+
+</html>
